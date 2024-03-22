@@ -1,11 +1,10 @@
-Parašom savo pirmą programą
-## First program
-```css
+## Pirmoji programa
+```c++
 #include <iostream>
 using namespace std;
 
 int main() {
-  cout << "Hello World!";
+  cout << "Hello world!";
   return 0;
 }
 ```
