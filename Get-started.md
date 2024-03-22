@@ -1,3 +1,4 @@
+Parašom savo pirmą programą
 ## First program
 ```css
 #include <iostream>
@@ -8,4 +9,4 @@ int main() {
   return 0;
 }
 ```
-ghjhgjghjgjghj
+Then, go to Build > Build and Run to run (execute) the program. The result will look something to this:
