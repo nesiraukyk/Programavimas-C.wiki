@@ -13,9 +13,9 @@
 
 ### Tupmai apie C++ programavimo kalbą:
 
-* C kalba sukurta 1972m., C++ kalba sukurta 1985m (prieš 39 metus).
-
 * C++ viena iš populiariausiu programavimo kalbų pasaulyje. (https://www.statista.com/statistics/793628/worldwide-developer-survey-most-used-languages/)
+
+* C kalba sukurta 1972m., C++ kalba sukurta 1985m (prieš 39 metus).
 
 * C++ naudojama kurti programinę įrangą, operacines sistemas, grafines sąsajas, žaidimus, internetinius puslapius ir kt.
 
