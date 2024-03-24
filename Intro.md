@@ -9,8 +9,6 @@
 
   01001000 01000101 01001100
 
-* Programavimo kalba, tai kalba tarp žmogaus ir kompiuterio.
-
 ### Tupmai apie C++ programavimo kalbą:
 
 * C++ viena iš populiariausiu programavimo kalbų pasaulyje. (https://www.statista.com/statistics/793628/worldwide-developer-survey-most-used-languages/)
