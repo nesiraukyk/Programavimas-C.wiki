@@ -144,8 +144,9 @@ Bet kokį tekstą tarp `/*` ir `*/` bus nepaisoma kompiliatoriaus:
 2. Antroje eilutėje mokyklos pavadinimą;
 3. Trečioje eilutėje atspausdintų tuščia eilutę;
 4. Ketvirtoje eilutėje dalyko pavadinimą kurį šiuo metu mokotės.
-5. Penktą ir šeštą eilutę atspausdintų tuščia eilutę;
+5. Penktoje ir šeštoje eilutėje atspausdintų tuščią eilutę;
 6. Šeštą eilutę šios dienos datą.
+7. Paskutinėje, atskiroje eilutės pabaigoje uždėti komentarą, "Mano pirmoji programa"
 
 
 
